@@ -1,0 +1,962 @@
+[
+  {
+    "id": "TXN-1001",
+    "date": "2026-11-01",
+    "service": "Wellness membership",
+    "channel": "Online",
+    "amount_inr": 750,
+    "status": "Paid"
+  },
+  {
+    "id": "TXN-1002",
+    "date": "2026-11-02",
+    "service": "Corporate screening",
+    "channel": "Partner",
+    "amount_inr": 750,
+    "status": "Paid"
+  },
+  {
+    "id": "TXN-1003",
+    "date": "2026-11-03",
+    "service": "Training workshop",
+    "channel": "Desk",
+    "amount_inr": 1800,
+    "status": "Pending"
+  },
+  {
+    "id": "TXN-1004",
+    "date": "2026-11-04",
+    "service": "Equipment rental",
+    "channel": "Online",
+    "amount_inr": 1200,
+    "status": "Paid"
+  },
+  {
+    "id": "TXN-1005",
+    "date": "2026-11-05",
+    "service": "Wellness membership",
+    "channel": "Partner",
+    "amount_inr": 1200,
+    "status": "Refunded"
+  },
+  {
+    "id": "TXN-1006",
+    "date": "2026-11-06",
+    "service": "Corporate screening",
+    "channel": "Desk",
+    "amount_inr": 1200,
+    "status": "Paid"
+  },
+  {
+    "id": "TXN-1007",
+    "date": "2026-11-07",
+    "service": "Training workshop",
+    "channel": "Online",
+    "amount_inr": 750,
+    "status": "Paid"
+  },
+  {
+    "id": "TXN-1008",
+    "date": "2026-11-08",
+    "service": "Equipment rental",
+    "channel": "Partner",
+    "amount_inr": 3600,
+    "status": "Pending"
+  },
+  {
+    "id": "TXN-1009",
+    "date": "2026-11-09",
+    "service": "Wellness membership",
+    "channel": "Desk",
+    "amount_inr": 750,
+    "status": "Paid"
+  },
+  {
+    "id": "TXN-1010",
+    "date": "2026-11-10",
+    "service": "Corporate screening",
+    "channel": "Online",
+    "amount_inr": 3600,
+    "status": "Refunded"
+  },
+  {
+    "id": "TXN-1011",
+    "date": "2026-11-11",
+    "service": "Training workshop",
+    "channel": "Partner",
+    "amount_inr": 2400,
+    "status": "Paid"
+  },
+  {
+    "id": "TXN-1012",
+    "date": "2026-11-12",
+    "service": "Equipment rental",
+    "channel": "Desk",
+    "amount_inr": 750,
+    "status": "Paid"
+  },
+  {
+    "id": "TXN-1013",
+    "date": "2026-11-13",
+    "service": "Wellness membership",
+    "channel": "Online",
+    "amount_inr": 750,
+    "status": "Pending"
+  },
+  {
+    "id": "TXN-1014",
+    "date": "2026-11-14",
+    "service": "Corporate screening",
+    "channel": "Partner",
+    "amount_inr": 750,
+    "status": "Paid"
+  },
+  {
+    "id": "TXN-1015",
+    "date": "2026-11-15",
+    "service": "Training workshop",
+    "channel": "Desk",
+    "amount_inr": 1200,
+    "status": "Refunded"
+  },
+  {
+    "id": "TXN-1016",
+    "date": "2026-11-16",
+    "service": "Equipment rental",
+    "channel": "Online",
+    "amount_inr": 1200,
+    "status": "Paid"
+  },
+  {
+    "id": "TXN-1017",
+    "date": "2026-11-17",
+    "service": "Wellness membership",
+    "channel": "Partner",
+    "amount_inr": 3600,
+    "status": "Paid"
+  },
+  {
+    "id": "TXN-1018",
+    "date": "2026-11-18",
+    "service": "Corporate screening",
+    "channel": "Desk",
+    "amount_inr": 3600,
+    "status": "Pending"
+  },
+  {
+    "id": "TXN-1019",
+    "date": "2026-11-19",
+    "service": "Training workshop",
+    "channel": "Online",
+    "amount_inr": 750,
+    "status": "Paid"
+  },
+  {
+    "id": "TXN-1020",
+    "date": "2026-11-20",
+    "service": "Equipment rental",
+    "channel": "Partner",
+    "amount_inr": 3600,
+    "status": "Refunded"
+  },
+  {
+    "id": "TXN-1021",
+    "date": "2026-11-21",
+    "service": "Wellness membership",
+    "channel": "Desk",
+    "amount_inr": 1200,
+    "status": "Paid"
+  },
+  {
+    "id": "TXN-1022",
+    "date": "2026-11-22",
+    "service": "Corporate screening",
+    "channel": "Online",
+    "amount_inr": 3600,
+    "status": "Paid"
+  },
+  {
+    "id": "TXN-1023",
+    "date": "2026-11-23",
+    "service": "Training workshop",
+    "channel": "Partner",
+    "amount_inr": 2400,
+    "status": "Pending"
+  },
+  {
+    "id": "TXN-1024",
+    "date": "2026-11-24",
+    "service": "Equipment rental",
+    "channel": "Desk",
+    "amount_inr": 1200,
+    "status": "Paid"
+  },
+  {
+    "id": "TXN-1025",
+    "date": "2026-11-25",
+    "service": "Wellness membership",
+    "channel": "Online",
+    "amount_inr": 2400,
+    "status": "Refunded"
+  },
+  {
+    "id": "TXN-1026",
+    "date": "2026-11-26",
+    "service": "Corporate screening",
+    "channel": "Partner",
+    "amount_inr": 3600,
+    "status": "Paid"
+  },
+  {
+    "id": "TXN-1027",
+    "date": "2026-11-27",
+    "service": "Training workshop",
+    "channel": "Desk",
+    "amount_inr": 1800,
+    "status": "Paid"
+  },
+  {
+    "id": "TXN-1028",
+    "date": "2026-11-28",
+    "service": "Equipment rental",
+    "channel": "Online",
+    "amount_inr": 750,
+    "status": "Pending"
+  },
+  {
+    "id": "TXN-1029",
+    "date": "2026-11-29",
+    "service": "Wellness membership",
+    "channel": "Partner",
+    "amount_inr": 1200,
+    "status": "Paid"
+  },
+  {
+    "id": "TXN-1030",
+    "date": "2026-11-30",
+    "service": "Corporate screening",
+    "channel": "Desk",
+    "amount_inr": 2400,
+    "status": "Refunded"
+  },
+  {
+    "id": "TXN-1031",
+    "date": "2026-11-01",
+    "service": "Training workshop",
+    "channel": "Online",
+    "amount_inr": 1800,
+    "status": "Paid"
+  },
+  {
+    "id": "TXN-1032",
+    "date": "2026-11-02",
+    "service": "Equipment rental",
+    "channel": "Partner",
+    "amount_inr": 1800,
+    "status": "Paid"
+  },
+  {
+    "id": "TXN-1033",
+    "date": "2026-11-03",
+    "service": "Wellness membership",
+    "channel": "Desk",
+    "amount_inr": 1200,
+    "status": "Pending"
+  },
+  {
+    "id": "TXN-1034",
+    "date": "2026-11-04",
+    "service": "Corporate screening",
+    "channel": "Online",
+    "amount_inr": 1200,
+    "status": "Paid"
+  },
+  {
+    "id": "TXN-1035",
+    "date": "2026-11-05",
+    "service": "Training workshop",
+    "channel": "Partner",
+    "amount_inr": 1800,
+    "status": "Refunded"
+  },
+  {
+    "id": "TXN-1036",
+    "date": "2026-11-06",
+    "service": "Equipment rental",
+    "channel": "Desk",
+    "amount_inr": 750,
+    "status": "Paid"
+  },
+  {
+    "id": "TXN-1037",
+    "date": "2026-11-07",
+    "service": "Wellness membership",
+    "channel": "Online",
+    "amount_inr": 750,
+    "status": "Paid"
+  },
+  {
+    "id": "TXN-1038",
+    "date": "2026-11-08",
+    "service": "Corporate screening",
+    "channel": "Partner",
+    "amount_inr": 2400,
+    "status": "Pending"
+  },
+  {
+    "id": "TXN-1039",
+    "date": "2026-11-09",
+    "service": "Training workshop",
+    "channel": "Desk",
+    "amount_inr": 750,
+    "status": "Paid"
+  },
+  {
+    "id": "TXN-1040",
+    "date": "2026-11-10",
+    "service": "Equipment rental",
+    "channel": "Online",
+    "amount_inr": 1800,
+    "status": "Refunded"
+  },
+  {
+    "id": "TXN-1041",
+    "date": "2026-11-11",
+    "service": "Wellness membership",
+    "channel": "Partner",
+    "amount_inr": 1800,
+    "status": "Paid"
+  },
+  {
+    "id": "TXN-1042",
+    "date": "2026-11-12",
+    "service": "Corporate screening",
+    "channel": "Desk",
+    "amount_inr": 3600,
+    "status": "Paid"
+  },
+  {
+    "id": "TXN-1043",
+    "date": "2026-11-13",
+    "service": "Training workshop",
+    "channel": "Online",
+    "amount_inr": 1800,
+    "status": "Pending"
+  },
+  {
+    "id": "TXN-1044",
+    "date": "2026-11-14",
+    "service": "Equipment rental",
+    "channel": "Partner",
+    "amount_inr": 750,
+    "status": "Paid"
+  },
+  {
+    "id": "TXN-1045",
+    "date": "2026-11-15",
+    "service": "Wellness membership",
+    "channel": "Desk",
+    "amount_inr": 2400,
+    "status": "Refunded"
+  },
+  {
+    "id": "TXN-1046",
+    "date": "2026-11-16",
+    "service": "Corporate screening",
+    "channel": "Online",
+    "amount_inr": 3600,
+    "status": "Paid"
+  },
+  {
+    "id": "TXN-1047",
+    "date": "2026-11-17",
+    "service": "Training workshop",
+    "channel": "Partner",
+    "amount_inr": 750,
+    "status": "Paid"
+  },
+  {
+    "id": "TXN-1048",
+    "date": "2026-11-18",
+    "service": "Equipment rental",
+    "channel": "Desk",
+    "amount_inr": 2400,
+    "status": "Pending"
+  },
+  {
+    "id": "TXN-1049",
+    "date": "2026-11-19",
+    "service": "Wellness membership",
+    "channel": "Online",
+    "amount_inr": 750,
+    "status": "Paid"
+  },
+  {
+    "id": "TXN-1050",
+    "date": "2026-11-20",
+    "service": "Corporate screening",
+    "channel": "Partner",
+    "amount_inr": 3600,
+    "status": "Refunded"
+  },
+  {
+    "id": "TXN-1051",
+    "date": "2026-11-21",
+    "service": "Training workshop",
+    "channel": "Desk",
+    "amount_inr": 1800,
+    "status": "Paid"
+  },
+  {
+    "id": "TXN-1052",
+    "date": "2026-11-22",
+    "service": "Equipment rental",
+    "channel": "Online",
+    "amount_inr": 3600,
+    "status": "Paid"
+  },
+  {
+    "id": "TXN-1053",
+    "date": "2026-11-23",
+    "service": "Wellness membership",
+    "channel": "Partner",
+    "amount_inr": 1800,
+    "status": "Pending"
+  },
+  {
+    "id": "TXN-1054",
+    "date": "2026-11-24",
+    "service": "Corporate screening",
+    "channel": "Desk",
+    "amount_inr": 3600,
+    "status": "Paid"
+  },
+  {
+    "id": "TXN-1055",
+    "date": "2026-11-25",
+    "service": "Training workshop",
+    "channel": "Online",
+    "amount_inr": 1200,
+    "status": "Refunded"
+  },
+  {
+    "id": "TXN-1056",
+    "date": "2026-11-26",
+    "service": "Equipment rental",
+    "channel": "Partner",
+    "amount_inr": 750,
+    "status": "Paid"
+  },
+  {
+    "id": "TXN-1057",
+    "date": "2026-11-27",
+    "service": "Wellness membership",
+    "channel": "Desk",
+    "amount_inr": 750,
+    "status": "Paid"
+  },
+  {
+    "id": "TXN-1058",
+    "date": "2026-11-28",
+    "service": "Corporate screening",
+    "channel": "Online",
+    "amount_inr": 1200,
+    "status": "Pending"
+  },
+  {
+    "id": "TXN-1059",
+    "date": "2026-11-29",
+    "service": "Training workshop",
+    "channel": "Partner",
+    "amount_inr": 1800,
+    "status": "Paid"
+  },
+  {
+    "id": "TXN-1060",
+    "date": "2026-11-30",
+    "service": "Equipment rental",
+    "channel": "Desk",
+    "amount_inr": 750,
+    "status": "Refunded"
+  },
+  {
+    "id": "TXN-1061",
+    "date": "2026-11-01",
+    "service": "Wellness membership",
+    "channel": "Online",
+    "amount_inr": 1200,
+    "status": "Paid"
+  },
+  {
+    "id": "TXN-1062",
+    "date": "2026-11-02",
+    "service": "Corporate screening",
+    "channel": "Partner",
+    "amount_inr": 750,
+    "status": "Paid"
+  },
+  {
+    "id": "TXN-1063",
+    "date": "2026-11-03",
+    "service": "Training workshop",
+    "channel": "Desk",
+    "amount_inr": 2400,
+    "status": "Pending"
+  },
+  {
+    "id": "TXN-1064",
+    "date": "2026-11-04",
+    "service": "Equipment rental",
+    "channel": "Online",
+    "amount_inr": 1800,
+    "status": "Paid"
+  },
+  {
+    "id": "TXN-1065",
+    "date": "2026-11-05",
+    "service": "Wellness membership",
+    "channel": "Partner",
+    "amount_inr": 2400,
+    "status": "Refunded"
+  },
+  {
+    "id": "TXN-1066",
+    "date": "2026-11-06",
+    "service": "Corporate screening",
+    "channel": "Desk",
+    "amount_inr": 1800,
+    "status": "Paid"
+  },
+  {
+    "id": "TXN-1067",
+    "date": "2026-11-07",
+    "service": "Training workshop",
+    "channel": "Online",
+    "amount_inr": 1200,
+    "status": "Paid"
+  },
+  {
+    "id": "TXN-1068",
+    "date": "2026-11-08",
+    "service": "Equipment rental",
+    "channel": "Partner",
+    "amount_inr": 1800,
+    "status": "Pending"
+  },
+  {
+    "id": "TXN-1069",
+    "date": "2026-11-09",
+    "service": "Wellness membership",
+    "channel": "Desk",
+    "amount_inr": 1800,
+    "status": "Paid"
+  },
+  {
+    "id": "TXN-1070",
+    "date": "2026-11-10",
+    "service": "Corporate screening",
+    "channel": "Online",
+    "amount_inr": 1200,
+    "status": "Refunded"
+  },
+  {
+    "id": "TXN-1071",
+    "date": "2026-11-11",
+    "service": "Training workshop",
+    "channel": "Partner",
+    "amount_inr": 1800,
+    "status": "Paid"
+  },
+  {
+    "id": "TXN-1072",
+    "date": "2026-11-12",
+    "service": "Equipment rental",
+    "channel": "Desk",
+    "amount_inr": 750,
+    "status": "Paid"
+  },
+  {
+    "id": "TXN-1073",
+    "date": "2026-11-13",
+    "service": "Wellness membership",
+    "channel": "Online",
+    "amount_inr": 3600,
+    "status": "Pending"
+  },
+  {
+    "id": "TXN-1074",
+    "date": "2026-11-14",
+    "service": "Corporate screening",
+    "channel": "Partner",
+    "amount_inr": 1200,
+    "status": "Paid"
+  },
+  {
+    "id": "TXN-1075",
+    "date": "2026-11-15",
+    "service": "Training workshop",
+    "channel": "Desk",
+    "amount_inr": 3600,
+    "status": "Refunded"
+  },
+  {
+    "id": "TXN-1076",
+    "date": "2026-11-16",
+    "service": "Equipment rental",
+    "channel": "Online",
+    "amount_inr": 1200,
+    "status": "Paid"
+  },
+  {
+    "id": "TXN-1077",
+    "date": "2026-11-17",
+    "service": "Wellness membership",
+    "channel": "Partner",
+    "amount_inr": 1200,
+    "status": "Paid"
+  },
+  {
+    "id": "TXN-1078",
+    "date": "2026-11-18",
+    "service": "Corporate screening",
+    "channel": "Desk",
+    "amount_inr": 2400,
+    "status": "Pending"
+  },
+  {
+    "id": "TXN-1079",
+    "date": "2026-11-19",
+    "service": "Training workshop",
+    "channel": "Online",
+    "amount_inr": 2400,
+    "status": "Paid"
+  },
+  {
+    "id": "TXN-1080",
+    "date": "2026-11-20",
+    "service": "Equipment rental",
+    "channel": "Partner",
+    "amount_inr": 1800,
+    "status": "Refunded"
+  },
+  {
+    "id": "TXN-1081",
+    "date": "2026-11-21",
+    "service": "Wellness membership",
+    "channel": "Desk",
+    "amount_inr": 3600,
+    "status": "Paid"
+  },
+  {
+    "id": "TXN-1082",
+    "date": "2026-11-22",
+    "service": "Corporate screening",
+    "channel": "Online",
+    "amount_inr": 1200,
+    "status": "Paid"
+  },
+  {
+    "id": "TXN-1083",
+    "date": "2026-11-23",
+    "service": "Training workshop",
+    "channel": "Partner",
+    "amount_inr": 1800,
+    "status": "Pending"
+  },
+  {
+    "id": "TXN-1084",
+    "date": "2026-11-24",
+    "service": "Equipment rental",
+    "channel": "Desk",
+    "amount_inr": 750,
+    "status": "Paid"
+  },
+  {
+    "id": "TXN-1085",
+    "date": "2026-11-25",
+    "service": "Wellness membership",
+    "channel": "Online",
+    "amount_inr": 1200,
+    "status": "Refunded"
+  },
+  {
+    "id": "TXN-1086",
+    "date": "2026-11-26",
+    "service": "Corporate screening",
+    "channel": "Partner",
+    "amount_inr": 750,
+    "status": "Paid"
+  },
+  {
+    "id": "TXN-1087",
+    "date": "2026-11-27",
+    "service": "Training workshop",
+    "channel": "Desk",
+    "amount_inr": 1800,
+    "status": "Paid"
+  },
+  {
+    "id": "TXN-1088",
+    "date": "2026-11-28",
+    "service": "Equipment rental",
+    "channel": "Online",
+    "amount_inr": 2400,
+    "status": "Pending"
+  },
+  {
+    "id": "TXN-1089",
+    "date": "2026-11-29",
+    "service": "Wellness membership",
+    "channel": "Partner",
+    "amount_inr": 1800,
+    "status": "Paid"
+  },
+  {
+    "id": "TXN-1090",
+    "date": "2026-11-30",
+    "service": "Corporate screening",
+    "channel": "Desk",
+    "amount_inr": 750,
+    "status": "Refunded"
+  },
+  {
+    "id": "TXN-1091",
+    "date": "2026-11-01",
+    "service": "Training workshop",
+    "channel": "Online",
+    "amount_inr": 1200,
+    "status": "Paid"
+  },
+  {
+    "id": "TXN-1092",
+    "date": "2026-11-02",
+    "service": "Equipment rental",
+    "channel": "Partner",
+    "amount_inr": 3600,
+    "status": "Paid"
+  },
+  {
+    "id": "TXN-1093",
+    "date": "2026-11-03",
+    "service": "Wellness membership",
+    "channel": "Desk",
+    "amount_inr": 1800,
+    "status": "Pending"
+  },
+  {
+    "id": "TXN-1094",
+    "date": "2026-11-04",
+    "service": "Corporate screening",
+    "channel": "Online",
+    "amount_inr": 1200,
+    "status": "Paid"
+  },
+  {
+    "id": "TXN-1095",
+    "date": "2026-11-05",
+    "service": "Training workshop",
+    "channel": "Partner",
+    "amount_inr": 2400,
+    "status": "Refunded"
+  },
+  {
+    "id": "TXN-1096",
+    "date": "2026-11-06",
+    "service": "Equipment rental",
+    "channel": "Desk",
+    "amount_inr": 2400,
+    "status": "Paid"
+  },
+  {
+    "id": "TXN-1097",
+    "date": "2026-11-07",
+    "service": "Wellness membership",
+    "channel": "Online",
+    "amount_inr": 2400,
+    "status": "Paid"
+  },
+  {
+    "id": "TXN-1098",
+    "date": "2026-11-08",
+    "service": "Corporate screening",
+    "channel": "Partner",
+    "amount_inr": 1200,
+    "status": "Pending"
+  },
+  {
+    "id": "TXN-1099",
+    "date": "2026-11-09",
+    "service": "Training workshop",
+    "channel": "Desk",
+    "amount_inr": 1800,
+    "status": "Paid"
+  },
+  {
+    "id": "TXN-1100",
+    "date": "2026-11-10",
+    "service": "Equipment rental",
+    "channel": "Online",
+    "amount_inr": 1200,
+    "status": "Refunded"
+  },
+  {
+    "id": "TXN-1101",
+    "date": "2026-11-11",
+    "service": "Wellness membership",
+    "channel": "Partner",
+    "amount_inr": 1200,
+    "status": "Paid"
+  },
+  {
+    "id": "TXN-1102",
+    "date": "2026-11-12",
+    "service": "Corporate screening",
+    "channel": "Desk",
+    "amount_inr": 3600,
+    "status": "Paid"
+  },
+  {
+    "id": "TXN-1103",
+    "date": "2026-11-13",
+    "service": "Training workshop",
+    "channel": "Online",
+    "amount_inr": 3600,
+    "status": "Pending"
+  },
+  {
+    "id": "TXN-1104",
+    "date": "2026-11-14",
+    "service": "Equipment rental",
+    "channel": "Partner",
+    "amount_inr": 1800,
+    "status": "Paid"
+  },
+  {
+    "id": "TXN-1105",
+    "date": "2026-11-15",
+    "service": "Wellness membership",
+    "channel": "Desk",
+    "amount_inr": 3600,
+    "status": "Refunded"
+  },
+  {
+    "id": "TXN-1106",
+    "date": "2026-11-16",
+    "service": "Corporate screening",
+    "channel": "Online",
+    "amount_inr": 2400,
+    "status": "Paid"
+  },
+  {
+    "id": "TXN-1107",
+    "date": "2026-11-17",
+    "service": "Training workshop",
+    "channel": "Partner",
+    "amount_inr": 3600,
+    "status": "Paid"
+  },
+  {
+    "id": "TXN-1108",
+    "date": "2026-11-18",
+    "service": "Equipment rental",
+    "channel": "Desk",
+    "amount_inr": 2400,
+    "status": "Pending"
+  },
+  {
+    "id": "TXN-1109",
+    "date": "2026-11-19",
+    "service": "Wellness membership",
+    "channel": "Online",
+    "amount_inr": 1800,
+    "status": "Paid"
+  },
+  {
+    "id": "TXN-1110",
+    "date": "2026-11-20",
+    "service": "Corporate screening",
+    "channel": "Partner",
+    "amount_inr": 1200,
+    "status": "Refunded"
+  },
+  {
+    "id": "TXN-1111",
+    "date": "2026-11-21",
+    "service": "Training workshop",
+    "channel": "Desk",
+    "amount_inr": 1200,
+    "status": "Paid"
+  },
+  {
+    "id": "TXN-1112",
+    "date": "2026-11-22",
+    "service": "Equipment rental",
+    "channel": "Online",
+    "amount_inr": 3600,
+    "status": "Paid"
+  },
+  {
+    "id": "TXN-1113",
+    "date": "2026-11-23",
+    "service": "Wellness membership",
+    "channel": "Partner",
+    "amount_inr": 2400,
+    "status": "Pending"
+  },
+  {
+    "id": "TXN-1114",
+    "date": "2026-11-24",
+    "service": "Corporate screening",
+    "channel": "Desk",
+    "amount_inr": 750,
+    "status": "Paid"
+  },
+  {
+    "id": "TXN-1115",
+    "date": "2026-11-25",
+    "service": "Training workshop",
+    "channel": "Online",
+    "amount_inr": 750,
+    "status": "Refunded"
+  },
+  {
+    "id": "TXN-1116",
+    "date": "2026-11-26",
+    "service": "Equipment rental",
+    "channel": "Partner",
+    "amount_inr": 750,
+    "status": "Paid"
+  },
+  {
+    "id": "TXN-1117",
+    "date": "2026-11-27",
+    "service": "Wellness membership",
+    "channel": "Desk",
+    "amount_inr": 1200,
+    "status": "Paid"
+  },
+  {
+    "id": "TXN-1118",
+    "date": "2026-11-28",
+    "service": "Corporate screening",
+    "channel": "Online",
+    "amount_inr": 1200,
+    "status": "Pending"
+  },
+  {
+    "id": "TXN-1119",
+    "date": "2026-11-29",
+    "service": "Training workshop",
+    "channel": "Partner",
+    "amount_inr": 2400,
+    "status": "Paid"
+  },
+  {
+    "id": "TXN-1120",
+    "date": "2026-11-30",
+    "service": "Equipment rental",
+    "channel": "Desk",
+    "amount_inr": 3600,
+    "status": "Refunded"
+  }
+]
