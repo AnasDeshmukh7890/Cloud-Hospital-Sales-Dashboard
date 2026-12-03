@@ -4,12 +4,13 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "dev": "vite",
-    "api": "node api/server.mjs",
-    "build": "vite build",
-    "preview": "vite preview",
-    "lint": "eslint src --ext .js,.jsx"
-  },
+  "dev": "vite",
+  "api": "node api/server.mjs",
+  "start": "node api/server.mjs",
+  "build": "vite build",
+  "preview": "vite preview",
+  "lint": "eslint src --ext .js,.jsx"
+},
   "dependencies": {
     "prop-types": "^15.8.1",
     "react": "^18.3.1",
